@@ -48,3 +48,5 @@ public class Biblioteca {
         return texto.strip();
     }
 }
+
+//buscar titulo
