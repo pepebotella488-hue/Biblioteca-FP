@@ -50,3 +50,5 @@ public class Biblioteca {
 }
 
 //buscar titulo
+
+//validar socio
